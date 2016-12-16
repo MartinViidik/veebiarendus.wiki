@@ -1,0 +1,1 @@
+Minu portfolio lehe wiki
