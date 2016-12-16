@@ -2,6 +2,7 @@
 
 1.1 Uue postituse loomine
 ![](http://i.imgur.com/tuoIjWy.png)
+
 Avades enda wordpressi admini lehe, vasakul oleval ribal vali "Posts" ja selle alt "Add New"
 
 1.2 Sisu kirjutamine
