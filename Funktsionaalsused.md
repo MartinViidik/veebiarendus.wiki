@@ -15,4 +15,13 @@ Kasutan plugini "dropbox backup and restore", mida kasutaksin selleks, kui ma ta
 # A/B Testimine
 
 Tänu Header ja Footer pluginile Wordpressis oli selle koodi paigaldamine suhteliselt kerge. Lihtsalt kui lisada uus leht lehele, tuleb kindlaks teha, et see tuleb välja jätta testimisest, muidu leht hakkab ümberjuhitama lehtedel millel ta seda tegema ei peaks. 
+
 Lehel käib testimine niimoodi, et kui about lehele minna, siis 100% kasutajatest viiakse üle alternatiivsele (lisaks ka koledamale) versioonile sellest lehest. Lisaks on ka võimalus muuta kui palju % kasutajatest viiakse üle alternatiivile.
+
+# Custom form
+
+Blogile on võimalik lisada custom form, mis laseb kasutajal sisestada antud artikli autori nime. Artikli nime sisestamine käib uue blogi postituse tegemise jooksul, formide juures. 
+
+![](http://i.imgur.com/kcb01Jk.png)
+
+Blogi php koodis on sellele pühendatud sektsioon mis paigaldab selle teksti enne blogi sisu alustamist.
