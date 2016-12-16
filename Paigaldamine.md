@@ -1,0 +1,1 @@
+Veebileht on üles paigaldatud DigitalOceani pilveserverile, mis jooksutab Ubuntu 16.04'ja.
