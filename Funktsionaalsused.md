@@ -35,4 +35,9 @@ Single.php koodis on sellele pühendatud sektsioon mis paigaldab selle teksti en
 `} ?>`
 `</ul>`
 
+# XML Sitemap
+https://www.martinviidik.com/index.php?xml_sitemap=params=
+
+Genereeritud XML Sitemap Generator pluginiga ja lisaks veel üle testitud google search console testeriga
+
 
