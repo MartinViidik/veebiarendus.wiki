@@ -25,10 +25,10 @@ Blogile on võimalik lisada custom form, mis laseb kasutajal sisestada antud art
 ![](http://i.imgur.com/kcb01Jk.png)
 
 Single.php koodis on sellele pühendatud sektsioon mis paigaldab selle teksti enne blogi sisu alustamist.
-`            <div class="blog-content <?php echo esc_attr($wrapper); ?>">
-							<?php $credits = get_post_meta($post->ID, 'credits', false); ?>
-							<ul>
-									<?php foreach($credits as $credit) {
-											echo '<li>'.$credit.'</li>';
-											} ?>
-							</ul>`
+`<div class="blog-content <?php echo esc_attr($wrapper); ?>">
+<?php $credits = get_post_meta($post->ID, 'credits', false); ?>
+<ul>
+  <?php foreach($credits as $credit) {
+  echo '<li>'.$credit.'</li>';
+  } ?>
+</ul>`
