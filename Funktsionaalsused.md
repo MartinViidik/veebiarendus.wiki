@@ -1,3 +1,7 @@
+# 404 leht
+Ise olen ka üllatunud selle funktsionaalsuse töötamises, ma paigaldasin plugini mis käsitleb 404 lehtede kuvamist, aga arvasin, et mu nginxi lisatud koodi jupp overrideb selle, aga lehe kallal töötamise ajal tuli see ette.
+![](http://i.imgur.com/msmB1NW.png)
+
 # Contact form
 
 About lehel on olemas contact form 7 pluginiga pandud emaili väli. Selleks, et saada antud funktsionaalsus tööle pidi ka lisaks paigaldama Gmail SMTP nimelise plugini mis seadistas lehte gmaili kasutama.
